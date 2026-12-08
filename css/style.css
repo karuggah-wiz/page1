@@ -10,16 +10,19 @@ body{
     display: flex;
     justify-content: center;
     align-items: center;
+    background-image: url(/images/pexels-stephen-leonardi-587681991-38247075.jpg);
+    background-size: cover;
 }
 
 .content{
     height: 70%;
     width: 30%;
-    border: 1px solid black;
+    border: 1px solid white;
     display: flex;
     justify-content: center;
     align-items: center;
     flex-direction: column;
+    color: white;
 }
 
 .content input{
